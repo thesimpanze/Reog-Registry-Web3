@@ -1,0 +1,239 @@
+{
+  "chainId": 31337,
+  "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "pemanggil",
+          "type": "address"
+        }
+      ],
+      "name": "BukanPemilik",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "JenisTidakValid",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "name": "KaryaTidakAda",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NamaTidakValid",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PenerimaTidakValid",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "dari",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "ke",
+          "type": "address"
+        }
+      ],
+      "name": "KaryaDialihkan",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "pengrajin",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "nama",
+          "type": "string"
+        }
+      ],
+      "name": "KaryaDidaftarkan",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "pemilikBaru",
+          "type": "address"
+        }
+      ],
+      "name": "alihkan",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "name": "ambil",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "nama",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "jenis",
+              "type": "string"
+            },
+            {
+              "internalType": "address",
+              "name": "pengrajin",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "pemilik",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "dibuatPada",
+              "type": "uint256"
+            }
+          ],
+          "internalType": "struct ReogRegistry.Karya",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "ambilSemua",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "nama",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "jenis",
+              "type": "string"
+            },
+            {
+              "internalType": "address",
+              "name": "pengrajin",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "pemilik",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "dibuatPada",
+              "type": "uint256"
+            }
+          ],
+          "internalType": "struct ReogRegistry.Karya[]",
+          "name": "",
+          "type": "tuple[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "nama",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "jenis",
+          "type": "string"
+        }
+      ],
+      "name": "daftarkan",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "id",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "jumlah",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ]
+}
